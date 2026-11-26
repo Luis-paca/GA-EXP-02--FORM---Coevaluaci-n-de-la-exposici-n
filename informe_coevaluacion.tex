@@ -1,0 +1,171 @@
+%============================================================
+% INFORME DE COEVALUACION DE EXPOSICIONES (GA-EXP-02 - FORM)
+% Aplicaciones Distribuidas (ISR-701) -- UTEQ -- SPA 2026-2027
+% Compilacion: pdflatex informe_coevaluacion.tex (dos veces)
+%============================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-noquoting]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.2cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{uteqBlue}{HTML}{0E3F7E}
+\definecolor{uteqGray}{HTML}{F3F4F6}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.3}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\hdr}[1]{\textcolor{white}{\textbf{#1}}}
+
+\begin{document}
+
+\begin{center}
+	{\Large\bfseries\color{uteqBlue} Informe de coevaluación de exposiciones}\\[4pt]
+	{\large Aplicaciones Distribuidas (ISR-701) --- GA-EXP-02 - FORM}\\[4pt]
+	Evaluador: Luis Alberto Paca Pilataza \quad $\cdot$ \quad Equipo: LGG \quad $\cdot$ \quad Fecha de la sesión: 26/11/2026
+\end{center}
+
+%============================================================
+% GRUPO 1
+%============================================================
+\section{Grupo 1 --- Computación paralela}
+
+\textbf{Hora de inicio:} 08:30 \quad \textbf{Hora de fin:} 09:00 \quad \textbf{Duración:} 30 min \quad \textbf{Tiempo asignado $T$:} ninguno
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrieron la mayor parte de la guía, aunque faltaron temas importantes como hilos y un diagrama arquitectónico. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & Royer García explicó lo necesario en teoría; Diego Giraldo y Bryan Lombeida explicaron con claridad sus temas, sin errores graves detectados. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & Diego Giraldo hizo pruebas en tiempo real y mostró evidencia gráfica. Bryan Lombeida explicó la parte práctica pero le faltó detallar más el código en consola. Royer García solo explicó un fragmento de código sin práctica completa. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Mostraron recomendaciones y casos respaldados con evidencias, aunque faltó explicar un poco más a detalle las limitaciones y cuándo no conviene usarla. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 3 & La exposición de los tres integrantes (Diego Giraldo, Royer García y Bryan Lombeida) estuvo bien estructurada y se entendió todo, con apoyo gráfico en las pruebas. No hubo ronda de preguntas al final. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 4 & Mostraron referencias bibliográficas visibles en formato IEEE en sus diapositivas. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 3 + 20 \cdot 3 + 15 \cdot 3 + 20 \cdot 3 + 25 \cdot 3 + 10 \cdot 4}{4} \times \frac{10}{100} = \frac{310}{4} \times 0.1 = 7.8
+\]
+
+\textbf{Fortaleza:} Diego Giraldo hizo pruebas en tiempo real con evidencia gráfica y Bryan Lombeida presentó su exposición de forma clara y bien estructurada.
+
+\textbf{Mejora:} Incluir demostración práctica en la parte de Royer García (más allá de un fragmento de código), detallar el código de consola en la sección de Bryan Lombeida y agregar los temas faltantes de hilos y diagrama arquitectónico.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/grupo1.jpg} (ver Figura~\ref{fig:hoja_campo_1}).
+
+\clearpage
+
+\begin{figure}[p]
+	\centering
+	\includegraphics[width=0.92\linewidth]{hojas_campo/grupo1.jpg}
+	\caption{Hoja de campo del Grupo 1 (Computación paralela).}
+	\label{fig:hoja_campo_1}
+\end{figure}
+
+\clearpage
+
+%============================================================
+% GRUPO 2
+%============================================================
+\section{Grupo 2 --- RPC, gRPC y RMI}
+
+\textbf{Hora de inicio:} 09:00 \quad \textbf{Hora de fin:} 09:30 \quad \textbf{Duración:} 30 min \quad \textbf{Tiempo asignado $T$:} ninguno
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrieron todos los temas solicitados en la guía, aunque a algunos integrantes les faltó apoyar su explicación con un gráfico más representativo. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & Belinda Toaquiza explicó bien su parte pero le faltó explicar el significado de las siglas. Allison Mera explicó bien su tema y David Reinoso explicó RMI con gráfica señalando puntos críticos en diapositivas. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & Allison Mera explicó a detalle su ejercicio práctico, mostró la alerta que se ejecutó y explicó por qué pasó. David Reinoso detalló el código en consola. A Belinda Toaquiza le faltó reforzar la parte práctica. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Señalaron puntos críticos de las tecnologías en diapositivas y explicaron la causa de una alerta durante la práctica, aunque faltó profundizar en recomendaciones de cuándo usar cada opción y sus limitaciones. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 3 & Los tres integrantes (Belinda Toaquiza, Allison Mera y David Reinoso) explicaron de forma clara y estructurada, usando gráficas y marcando puntos críticos en diapositivas. No hubo ronda de preguntas al final. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 4 & Mostraron referencias bibliográficas visibles en formato IEEE en sus diapositivas. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 3 + 20 \cdot 3 + 15 \cdot 3 + 20 \cdot 3 + 25 \cdot 3 + 10 \cdot 4}{4} \times \frac{10}{100} = \frac{310}{4} \times 0.1 = 7.8
+\]
+
+\textbf{Fortaleza:} Allison Mera explicó a detalle su ejercicio práctico y la causa de la alerta ejecutada, y David Reinoso explicó RMI con gráfica detallando el código en consola y señalando puntos críticos en diapositivas.
+
+\textbf{Mejora:} Explicar el significado de las siglas técnicas usadas durante la exposición y reforzar la parte práctica en la intervención de Belinda Toaquiza.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/grupo2.jpg} (ver Figura~\ref{fig:hoja_campo_2}).
+
+\clearpage
+
+\begin{figure}[p]
+	\centering
+	\includegraphics[width=0.92\linewidth]{hojas_campo/grupo2.jpg}
+	\caption{Hoja de campo del Grupo 2 (RPC, gRPC y RMI).}
+	\label{fig:hoja_campo_2}
+\end{figure}
+
+%============================================================
+% PLANTILLA PARA SIGUIENTES GRUPOS (descomentar y copiar)
+%============================================================
+% \clearpage
+% \section{Grupo [N] --- [Título del tema]}
+%
+% \textbf{Hora de inicio:} [hh:mm] \quad \textbf{Hora de fin:} [hh:mm] \quad \textbf{Duración:} [n] min \quad \textbf{Tiempo asignado $T$:} ninguno
+%
+% \begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+% 	\hline
+% 	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+% 	\hline
+% 	D1 & Cumplimiento de la guía (10) & [0--4] & [Evidencia] \\
+% 	\hline
+% 	D2 & Fundamentación conceptual (20) & [0--4] & [Evidencia] \\
+% 	\hline
+% 	D3 & Desarrollo técnico y demostración (15) & [0--4] & [Evidencia] \\
+% 	\hline
+% 	D4 & Análisis crítico y recomendación (20) & [0--4] & [Evidencia] \\
+% 	\hline
+% 	D5 & Comunicación oral y visual (25) & [0--4] & [Evidencia] \\
+% 	\hline
+% 	D6 & Fuentes y créditos (10) & [0--4] & [Evidencia] \\
+% 	\hline
+% \end{tabularx}
+%
+% \textbf{Nota sugerida:}
+% \[
+% 	\frac{10 \cdot n_1 + 20 \cdot n_2 + 15 \cdot n_3 + 20 \cdot n_4 + 25 \cdot n_5 + 10 \cdot n_6}{4} \times \frac{10}{100} = [cuenta] = [x.x]
+% \]
+%
+% \textbf{Fortaleza:} [Fortaleza concreta.]
+%
+% \textbf{Mejora:} [Mejora accionable.]
+%
+% \textbf{Hoja de campo:} \texttt{hojas\_campo/grupo[N].jpg}
+
+\end{document}
