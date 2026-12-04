@@ -15,7 +15,9 @@ Informe individual de coevaluación de exposiciones para la asignatura **Aplicac
 ├── caratula_SGA.pdf           # PDF de 1 página para subir al SGA
 ├── hojas_campo/               # Fotografías de las hojas de campo manuscritas por grupo
 │   ├── grupo1.jpg
-│   └── grupo2.jpg
+│   ├── grupo2.jpg
+│   ├── grupo3.jpg
+│   └── grupo4.jpg
 └── README.md
 ```
 
